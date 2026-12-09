@@ -69,6 +69,11 @@ The helper uses `ContentValues` for inserts and updates, and `Cursor` objects fo
   `activity_contact_detail.xml` – UI.
 - `ContactValidatorTest.java` – unit tests for name, phone, and email validation.
 
+## Study guide
+
+For a full, explained walkthrough of the code, a 7-day study plan, exercises, and defense
+questions, see [STUDY_OUTLINE.md](STUDY_OUTLINE.md).
+
 ## Build and run
 
 Open the project in Android Studio and run it on a device or emulator, or use:
