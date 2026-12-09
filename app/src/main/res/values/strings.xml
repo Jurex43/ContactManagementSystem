@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Contact Management System</string>
+    <string name="toolbar_title">Contacts</string>
+
+    <string name="add_contact">Add contact</string>
+    <string name="edit_contact">Edit contact</string>
+    <string name="edit_contact_with_id">Edit contact #%1$d</string>
+    <string name="view_contact">View details</string>
+    <string name="contact_details">Contact details</string>
+    <string name="contact_information">CONTACT INFORMATION</string>
+    <string name="delete_contact">Delete contact</string>
+    <string name="delete_contact_title">Delete contact?</string>
+    <string name="delete_contact_message">Delete %1$s? This can\'t be undone.</string>
+
+    <string name="full_name">Full name</string>
+    <string name="phone_number">Phone number</string>
+    <string name="phone_label">Phone</string>
+    <string name="phone_helper">7–15 digits; spaces, +, ( ), and hyphens are allowed</string>
+    <string name="email_address">Email address</string>
+    <string name="email_label">Email</string>
+    <string name="required_fields_hint">All fields are required.</string>
+    <string name="contact_id_value">Contact ID: %1$d</string>
+    <string name="contact_id_description">Contact ID %1$d</string>
+    <string name="initials_description">Initials %1$s</string>
+    <string name="phone_value">Phone: %1$s</string>
+    <string name="email_value">Email: %1$s</string>
+
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="refresh">Refresh</string>
+    <string name="more_options">More options</string>
+    <string name="more_options_for">More options for %1$s</string>
+
+    <string name="contact_saved">Contact added</string>
+    <string name="contact_updated">Contact updated</string>
+    <string name="contact_deleted">Contact deleted</string>
+    <string name="contacts_refreshed">Contact list refreshed</string>
+    <string name="save_failed">Could not save contact</string>
+    <string name="delete_failed">Could not delete contact</string>
+    <string name="contact_not_found">That contact no longer exists</string>
+
+    <string name="error_name_required">Enter a full name</string>
+    <string name="error_phone_required">Enter a phone number</string>
+    <string name="error_phone_invalid">Enter a valid phone number (7–15 digits)</string>
+    <string name="error_email_required">Enter an email address</string>
+    <string name="error_email_invalid">Enter a valid email address</string>
+
+    <string name="no_contacts_title">No contacts yet</string>
+    <string name="no_contacts_message">Tap the + button to add your first contact.</string>
+
+    <plurals name="contact_count">
+        <item quantity="one">%d contact</item>
+        <item quantity="other">%d contacts</item>
+    </plurals>
+</resources>
